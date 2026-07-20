@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список покупок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#054360;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:500px;
+    height: 200px;
+    background:rgb(241, 238, 244);
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 3px rgba(5, 2, 17, 0.2);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    justify-content: center;
+
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:1px solid #0f0101;
+    border-radius:30px;
+    margin-bottom:10px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:#090363;
+    color:rgb(230, 235, 235);
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#12036b;
+}
+
+.card{
+    background:rgb(226, 225, 230);
+    margin-top:10px;
+    padding:15px;
+    border-radius:50px;
+    box-shadow:0 3px 10px rgba(8, 8, 8, 0.2);
+}
+
+
+
+    </style>
+
+<div class="container">
+    <h2>Мой список покупок </h2>
+
+    <input type="text" id="text" placeholder="Введите товар">
+    <button id="btn">Добавить</button>
+
+    <div id="list"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
